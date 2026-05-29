@@ -1,9 +1,16 @@
 ## Hi there 👋 I'm Nayana Gupta
 
 # 💫 About Me:
-💻 Building full-stack web applications using MERN Stack<br>🚀 Focused on creating real-world projects with clean UI & scalable backend systems<br>🌱 Currently exploring Backend Optimization, System Design & DSA in Java<br>🎯 Preparing for Software Development & QA Engineering roles<br>🤝 Open to collaborating on Web Development and Open Source projects<br>📚 Strong interest in problem-solving, APIs, databases, and responsive applications<br>⚡ Fun fact: I enjoy turning ideas into working products more than just designing them<br>
+🎓 B.Tech CSE Student at GLA University
+💡 Full Stack Developer passionate about building impactful digital experiences
+🛠️ Skilled in MERN Stack, Java, REST APIs, and Database Management
+🌸 Love creating modern, responsive, and user-friendly applications
+📈 Constantly learning and improving through projects and problem-solving
 
 📫 Reach me at: naina.gupta09032005@gmail.com
+
+💻 Building full-stack web applications using MERN Stack<br>🚀 Focused on creating real-world projects with clean UI & scalable backend systems<br>🌱 Currently exploring Backend Optimization, System Design & DSA in Java<br>🎯 Preparing for Software Development & QA Engineering roles<br>🤝 Open to collaborating on Web Development and Open Source projects<br>📚 Strong interest in problem-solving, APIs, databases, and responsive applications<br>⚡ Fun fact: I enjoy turning ideas into working products more than just designing them<br>
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_tere_nainaaaa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/nayana-gupta-535b4626a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:naina.gupta09032005@gmail.com) 
